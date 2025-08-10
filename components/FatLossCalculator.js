@@ -52,7 +52,7 @@ export default function BodyGoalCalculator() {
         dailyChange = (goalWeightLoss * 7700) / (goalWeeks * 7)
       }
 
-      if (dailyChange > 1100) {
+      if (dailyChange > 1200) {
         setWarning(
           '⚠️ Warning: Your daily calorie deficit is very high. Consider lowering your weekly goal or increasing duration.'
         )
